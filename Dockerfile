@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM python:3.13.3
+FROM python:3.14.11
 WORKDIR /app
 
 # Sea ice index NetCDF files are read from a read-only file system.
